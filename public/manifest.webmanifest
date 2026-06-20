@@ -1,0 +1,18 @@
+{
+  "name": "Praveen Kumar Garlapati Portfolio",
+  "short_name": "Praveen Portfolio",
+  "description": "Premium Java Full Stack Developer portfolio",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "icons": [
+    {
+      "src": "/avatar.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
